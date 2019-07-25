@@ -15,6 +15,7 @@ https://heracl.es/
 https://wiki.xxiivv.com/#calendar
 http://estevancarlos.com/
 https://riad.blog/2018/06/07/efficient-client-data-management-for-wordpress-plugins/
+https://getdoingthings.com/
 
 ## Fonts
 https://fonts.google.com/specimen/Crimson+Text
